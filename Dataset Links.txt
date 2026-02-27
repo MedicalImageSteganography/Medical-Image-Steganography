@@ -1,0 +1,8 @@
+
+https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri
+
+https://www.kaggle.com/datasets/mohamedhanyyy/chest-ctscan-images
+
+ https://www.kaggle.com/datasets/nazmul0087/ct-kidney-dataset-normal-cyst-tumor-and-stone
+
+
